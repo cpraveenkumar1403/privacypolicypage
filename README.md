@@ -1,15 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy - Wordsy</title>
-<style>
-  body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; padding: 20px; line-height: 1.6; }
-  h1 { color: #333; }
-</style>
-</head>
-<body>
+
 <h1>Privacy Policy</h1>
 <p>Last updated: August 13, 2025</p>
 
