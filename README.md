@@ -1,5 +1,3 @@
-# privacypolicypage
-No Data Collected Version
 <!DOCTYPE html>
 <html lang="en">
 <head>
